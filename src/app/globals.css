@@ -15,7 +15,13 @@
 @media (prefers-color-scheme: dark) {
   :root {
     --background: #0a0a0a;
-    --foreground: #ededed;
+    --foreground: #000;
+    --bgGradient: linear-gradient(
+      to right bottom,
+      rgba(240, 253, 244, 0.842),
+      rgba(236, 253, 245, 0.712)
+    );
+    --heading: #14532d;
   }
 }
 
